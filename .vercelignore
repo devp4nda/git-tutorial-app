@@ -1,0 +1,6 @@
+node_modules
+dist
+workshop
+tests
+AGENTS.md
+*.log
